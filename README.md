@@ -212,4 +212,9 @@ What does the agreement say about billing?
 
 ## 👨‍💻 Author
 
+
+Developed by **Srinidhi Prasanna**
+
+GitHub: https://github.com/SrinidhiPras196
+
 Developed as part of a Healthcare AI Internship project focusing on Retrieval-Augmented Generation (RAG), document intelligence, and healthcare compliance automation.
