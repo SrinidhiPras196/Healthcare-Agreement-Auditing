@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment Variables
+.env
+
+# Chroma Database
+chroma_db/
+
+# Generated Outputs
+outputs/
+
+# Streamlit Cache
+.streamlit/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Uploaded files
+data/bill.pdf
+data/referral.pdf
+data/referral1.pdf
